@@ -47,7 +47,7 @@ Cowork, cf. L12 héritée).
 - **L'historique git d'avant le refactor a été écrasé** par squash en
   un seul commit « Pinkin V1.0 — initial public release ». Les 61
   commits précédents (qui contenaient les anciens secrets) sont
-  préservés dans la branche locale `archive/pre-public-v1` chez Cédric,
+  préservés dans la branche locale `archive/pre-public-v1` chez Cedric,
   jamais poussée. Côté GitHub : commit `220a969` unique sur main.
 
 ### Hébergement
@@ -173,7 +173,7 @@ secret Google) remplacé par `<<REPLACE-WITH-EXTENSION-CLIENT-SECRET>>`
 dans `secrets.example.js` et `pack-extension.sh`.
 
 Squash de l'historique git : branche `archive/pre-public-v1` créée
-LOCALEMENT chez Cédric (jamais poussée) — préserve les 61 commits
+LOCALEMENT chez Cedric (jamais poussée) — préserve les 61 commits
 S1→S9-ter. Main = orphan checkout + tout le tree actuel + commit
 unique. Force-push origin main. Origin/main = `220a969`.
 

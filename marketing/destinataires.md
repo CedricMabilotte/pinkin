@@ -22,7 +22,7 @@ Stratégie = artisanal et ciblé, pas growth massif.
 | **r/webdev** | Self post | jour J+2 | « Show: Open source Chrome ext + PWA, zero deps beyond Leaflet » |
 | **r/chrome** | Self post | jour J+3 | « New Chrome extension to see Google Contacts on a map » |
 | **Mastodon Fediverse** | Toot + thread | jour J | hashtags `#privacy #FOSS #OpenSource #AGPL #PinkinApp` |
-| **LinkedIn** (Cédric) | Post | jour J+2 | angle indie maker / posture éthique |
+| **LinkedIn** (Cedric) | Post | jour J+2 | angle indie maker / posture éthique |
 
 ### Brouillon Show HN
 
@@ -110,7 +110,7 @@ Honest tech writeup (incl. the OAuth secret situation):
 
 No pressure to respond, just thought you might find it interesting.
 
-— Cédric
+— Cedric
 ```
 
 ---
