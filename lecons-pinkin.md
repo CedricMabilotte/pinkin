@@ -25,6 +25,7 @@ Piège secondaire : le npm 10.9 embarqué dans Node 22 plante
 de Vitest 4.1 — **régénérer le lock avec `npx npm@latest install`**, pas
 avec le npm par défaut. Règle : tout commit qui touche `devDependencies`
 embarque le lock, et on vérifie le run avant de fermer la session.
+Ajout 2026-12-25 : le npm 9.2 système plante pareil ; `npm update <paquet>` passe hors du lot vitest/vite. Ne pas le laisser réécrire le lock : il efface les champs `libc`.
 Verdict : *incident réel, cause hors code*. Statut : **clos**.
 
 ## Session #9-ter — 2026-05-29 (MARS-prod critique site)
