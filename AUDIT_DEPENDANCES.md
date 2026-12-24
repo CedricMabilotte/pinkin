@@ -39,6 +39,7 @@ Correctif proposé par npm pour la faille restante : `happy-dom@21.0.4`, `isSemV
 | vite | transitive | 8.3.3 | 8.3.8 | — | — |
 | ws | transitive | 8.22.0 | 8.23.4 | — | — |
 | semver | transitive | 7.8.5 | 7.8.6 | — | — |
+| rolldown, repli WASM (7 paquets, optionnels, dev) : @rolldown/binding-wasm32-wasi, @emnapi/core, @emnapi/runtime, @emnapi/wasi-threads, @napi-rs/wasm-runtime, @tybys/wasm-util, tslib | transitive | absent | 1.2.19, 2.0.0-beta.2, 2.0.0-beta.2, 2.2.0, 1.2.6, 0.10.5, 2.9.1 | — | — |
 | leaflet | directe (vendue dans `lib/`) | 1.9.4 | 1.9.4 | 1.9.4 | — |
 
 ## Vérifications sur le lock commité
@@ -49,8 +50,13 @@ Correctif proposé par npm pour la faille restante : `happy-dom@21.0.4`, `isSemV
 - `npm test` juste après : `Tests  165 passed (165)` (14 fichiers) ; dernière ligne :
   `Duration  955ms (transform 2.31s, setup 0ms, import 3.38s, tests 351ms, environment 379ms)`.
 - Pas de script `build` dans `package.json`.
-- `manifest.json` et `package.json` : `git diff 55a272a HEAD` vide. Aucun nouveau paquet, aucun nouvel hôte,
-  aucun nouveau scope.
+- `manifest.json` et `package.json` : `git diff 55a272a HEAD` vide. Aucune nouvelle dépendance directe, aucun
+  nouvel hôte, aucun nouveau scope ; 7 nouveaux paquets transitifs optionnels de dev, apportés par rolldown 1.2.19
+  (← vite ← vitest) : @rolldown/binding-wasm32-wasi, @emnapi/core et @emnapi/runtime (2.0.0-beta.2),
+  @emnapi/wasi-threads, @napi-rs/wasm-runtime, @tybys/wasm-util, tslib. Ce sont le repli WASM du binaire natif de
+  rolldown, non installé sur Linux x64 (absent de node_modules après npm ci : aucun fichier de ces paquets, npm 9
+  ne laisse que les dossiers de portée `@emnapi`, `@napi-rs`, `@tybys` vides). Aucun ne fait de requête réseau et
+  aucun n'entre dans l'extension ni dans la PWA.
 - Non lancés : E2E Playwright 1.66 (navigateur chromium de cette version absent en local), à lancer depuis Actions.
 
 ## Montées majeures non appliquées
