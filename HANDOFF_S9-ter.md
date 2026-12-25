@@ -168,7 +168,7 @@ secret (SHA-256 distinct du placeholder et de l'ancien). Rewrite
 `/auth/callback` HTTP 200. Headers sécurité présents. Pas de fuite L5.
 
 Avant le toggle public, hygiène anti-Secret-Scanning : placeholder
-`GOCSPX-YOUR_EXTENSION_CLIENT_SECRET` (qui a même format qu'un vrai
+`GOCSPX-…` (qui a même format qu'un vrai
 secret Google) remplacé par `<<REPLACE-WITH-EXTENSION-CLIENT-SECRET>>`
 dans `secrets.example.js` et `pack-extension.sh`.
 
